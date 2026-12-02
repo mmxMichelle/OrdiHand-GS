@@ -2,6 +2,8 @@
 
 Mingxuan Ma, Ronglai Zuo
 
+[**Project page**](https://mmxmichelle.github.io/OrdiHand-GS/) | [**Paper (arXiv)**](https://arxiv.org/abs/2611.33465)
+
 ![OrdiHand-GS](assets/teaser.jpg)
 
 When one hand passes in front of the other, a monocular expressive-body tracker can fit the 2D landmarks equally
@@ -49,4 +51,12 @@ Apache License 2.0, see `LICENSE` and `NOTICE.md`.
 
 ## Citation
 
-The paper link and BibTeX will be added here.
+```bibtex
+@article{ma2026ordihandgs,
+  title   = {OrdiHand-GS: Ordinal-Guided Tracking and Hand-Refined
+             Gaussian Avatars for Digital Signers},
+  author  = {Ma, Mingxuan and Zuo, Ronglai},
+  journal = {arXiv preprint arXiv:2611.33465},
+  year    = {2026}
+}
+```
